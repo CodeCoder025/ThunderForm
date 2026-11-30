@@ -1,2 +1,1 @@
-[EXAMPLE PROFILE]
-Your name is John Doe. You were born on the 1st of April 2003. A self-proclaimed professional daydreamer, amateur philosopher, and part-time collector of oddly shaped rocks, John has spent much of his life pursuing answers to questions nobody thought to ask. His hobbies include getting lost in places he's visited a hundred times, arguing with automated customer service systems, and confidently explaining things he only learned five minutes ago.
+[INPUT YOUR PROFILE HERE]
